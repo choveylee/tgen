@@ -40,6 +40,8 @@ github.com/choveylee/thttp v0.0.0-20261118060013-1ecea298af03 h1:lpWfOR9ktd/qtOU
 github.com/choveylee/thttp v0.0.0-20261118060013-1ecea298af03/go.mod h1:KgOGKKop8SnW3RQNoBzF0FXsWMAqHO1Sh4kd7h/+uO8=
 github.com/choveylee/thttp v0.0.0-20261119020723-51d3fb510b80 h1:M/L5bZIkAPZ6OPQz65Jlde2FG4Ej7Hf9u8ATlOMY/yc=
 github.com/choveylee/thttp v0.0.0-20261119020723-51d3fb510b80/go.mod h1:D3dqzIgJCA/JyXiHZ1rUTpYnQbU7c5MV4xDC2HQiXeI=
+github.com/choveylee/thttp v0.0.0-20261130043339-ca009f662874 h1:/2i1o1Rs0Y4DLBvcWQeraS3Ld2YHjbW3Xiunetbzw5Y=
+github.com/choveylee/thttp v0.0.0-20261130043339-ca009f662874/go.mod h1:D3dqzIgJCA/JyXiHZ1rUTpYnQbU7c5MV4xDC2HQiXeI=
 github.com/choveylee/tlimiter v0.0.0-20261115111535-a33dbf18b7e0 h1:jMyWPF0AOpVlujvtnkvmrdon5RuzIabCeUn3TlmVryA=
 github.com/choveylee/tlimiter v0.0.0-20261115111535-a33dbf18b7e0/go.mod h1:yJc6BTDDptUEnLUgy5Ze/EFZP1GsZtSmUNOT8tek01Y=
 github.com/choveylee/tlog v0.0.0-20261116080341-5b72778fcc36 h1:CBrmNFcFNbqd/ahPuG7Ywx3QLQdjxXpGyWoHzErrX70=

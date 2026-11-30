@@ -7,7 +7,7 @@ require (
 	github.com/choveylee/tcron v0.0.0-20261119020720-19cbbfbb88d5
 	github.com/choveylee/tdb v0.0.0-20261119020721-e6773d435c6e
 	github.com/choveylee/terror v0.0.0-20261115114137-e79937fc25fd
-	github.com/choveylee/thttp v0.0.0-20261119020723-51d3fb510b80
+	github.com/choveylee/thttp v0.0.0-20261130043339-ca009f662874
 	github.com/choveylee/tlog v0.0.0-20261119020720-3f6672c90890
 	github.com/choveylee/tserver v0.0.0-20261119020724-5135ef7f18fb
 	github.com/gin-gonic/gin v1.12.0
